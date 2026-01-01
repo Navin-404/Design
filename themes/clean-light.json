@@ -1,0 +1,137 @@
+{
+    "colors": {
+        "primary": {
+            "50": "#FAFAF9",
+            "100": "#F5F5F4",
+            "200": "#E7E5E4",
+            "300": "#D6D3D1",
+            "400": "#A8A29E",
+            "500": "#78716C",
+            "600": "#57534E",
+            "700": "#44403C",
+            "800": "#292524",
+            "900": "#1C1917"
+        },
+        "secondary": {
+            "50": "#FDF2F8",
+            "100": "#FCE7F3",
+            "200": "#FBCFE8",
+            "300": "#F9A8D4",
+            "400": "#F472B6",
+            "500": "#EC4899",
+            "600": "#DB2777",
+            "700": "#BE185D",
+            "800": "#9D174D",
+            "900": "#831843"
+        },
+        "status": {
+            "allowed": {
+                "light": "#DCFCE7",
+                "normal": "#22C55E",
+                "dark": "#166534"
+            },
+            "blocked": {
+                "light": "#FFE4E6",
+                "normal": "#F43F5E",
+                "dark": "#B91C1C"
+            },
+            "warning": {
+                "light": "#FFFBEB",
+                "normal": "#F59E0B",
+                "dark": "#92400E"
+            },
+            "visible": {
+                "light": "#E0E7FF",
+                "normal": "#6366F1",
+                "dark": "#3730A3"
+            }
+        },
+        "background": {
+            "primary": "#F3E8FF",
+            "surface": "#FFFFFF",
+            "elevated": "#F8FAFC",
+            "blocked": "#FFE4E6",
+            "allowed": "#DCFCE7"
+        },
+        "text": {
+            "primary": "#1F2937",
+            "secondary": "#6B7280",
+            "muted": "#9CA3AF",
+            "inverse": "#FFFFFF"
+        },
+        "border": {
+            "light": "#E5E7EB",
+            "normal": "#D1D5DB",
+            "dark": "#9CA3AF"
+        }
+    },
+    "typography": {
+        "fontFamily": {
+            "primary": "Inter, system-ui, sans-serif",
+            "monospace": "ui-monospace, SFMono-Regular, 'SF Mono', Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
+        },
+        "weights": {
+            "regular": 400,
+            "medium": 500,
+            "semibold": 600,
+            "bold": 700
+        },
+        "sizes": {
+            "xs": "0.75rem",
+            "sm": "0.875rem",
+            "base": "1rem",
+            "lg": "1.125rem",
+            "xl": "1.25rem",
+            "2xl": "1.5rem",
+            "3xl": "1.875rem",
+            "4xl": "2.25rem"
+        }
+    },
+    "spacing": {
+        "base": "0.25rem",
+        "scale": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.25,
+            1.5,
+            2,
+            2.5,
+            3,
+            3.5,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            16,
+            20,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+        ],
+        "principle": "Consistent, predictable spacing using 4px base unit. High density information, low visual noise."
+    },
+    "borderRadius": {
+        "none": "0px",
+        "sm": "0.125rem",
+        "base": "0.25rem",
+        "md": "0.375rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+    },
+    "shadows": {
+        "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+        "base": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)",
+        "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+        "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)"
+    }
+}

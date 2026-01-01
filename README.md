@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Visibility Report - UI Design Showcase
 
-## Getting Started
+This project demonstrates three distinct UI design patterns implemented in Next.js with Tailwind CSS, based on specific visual references.
 
-First, run the development server:
+## 🎨 Theme Breakdowns
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. Modern Dashboard (Procurement Style)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+A high-contrast, hybrid dashboard designed for financial or procurement data. It blends a light gray background with dark, gradient-filled content cards.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Primary Palette:**
+    * **Background:** `#E3E3E3` (Light Gray)
+    * **Cards:** Dark Gradients (`#2C2C2E` to `#1C1C1E`) and translucent white overlays.
+    * **Accent:** **Coral Red (`#FF4F5B`)** used for active states, notifications, and key alerts.
+* **Typography:**
+    * **Font:** `Inter` (Sans-Serif).
+    * **Style:** Headers are large and tightly tracked. Numbers are bold and prominent.
+* **Layout Principles:**
+    * **Bento Grid:** The layout uses a strict grid of highly rounded cards (`rounded-[32px]`).
+    * **Soft vs Hard:** The background is soft and neutral, while the cards are dark and hard-edged, creating a "floating" effect.
+    * **Visual Richness:** Uses blurred background blobs and gradients to add depth without clutter.
 
-## Learn More
+### 2. Clean Light Dashboard (Scheduler Style)
+*Ref: Image 3 - `image_236646.jpg`*
 
-To learn more about Next.js, take a look at the following resources:
+A productivity-focused interface imitating a task manager or calendar application. It focuses on clarity, whitespace, and pastel status indicators.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* **Primary Palette:**
+    * **Global Background:** `#F3E8FF` (Soft Lilac/Pink).
+    * **App Background:** Pure White (`#FFFFFF`).
+    * **Priority Pills:** Pastel backgrounds with saturated text:
+        * High: `#FFE4E6` / `#F43F5E` (Pink/Red)
+        * Medium: `#E0E7FF` / `#6366F1` (Indigo)
+* **Typography:**
+    * **Font:** `Inter`.
+    * **Style:** High hierarchy. Huge headers for the detail view, small uppercase labels for metadata.
+* **Layout Principles:**
+    * **Master-Detail Pattern:** A fixed-width list on the left and a fluid detail view on the right.
+    * **Icon Sidebar:** A slim, minimal sidebar for navigation, maximizing horizontal space for content.
+    * **Soft Shadows:** Cards use very subtle, large-spread shadows to lift off the white background.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 3. Dark Crypto Dashboard
+*Ref: Image 1 - `image_2369a6.jpg`*
 
-## Deploy on Vercel
+(Unchanged) A cyberpunk/Web3 aesthetic with neon accents on a deep navy background.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠 Usage
+
+1.  Run the project: `npm run dev`
+2.  Use the **Switch Theme** button in the top right.
+3.  Observe how the same underlying data (questions, metrics) is presented differently in each view.
